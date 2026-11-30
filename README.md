@@ -39,6 +39,7 @@
 | 演示 | 来源 |
 | --- | --- |
 | `demos/aclt-theater.html` | ACLt 仓库 `docs/00-overview/aclt-theater.html` 的副本，更新时重新复制 |
+| `demos/whitepaper-theater.html` | 与 ACLt 仓库 `docs/00-overview/whitepaper-theater.html` 内容相同，字体改从 Google Fonts 加载（与上一行的副本相同）；更新时同样替换 |
 | `demos/reachterminal/` | ReachTerminal v0.1.0 的真实前端；`data.js` 录制自本地后端加载 `examples/demo.json` 合成数据后的接口响应（分析日期 2026-10-09）；`shim.js` 按后端公式在浏览器中计算 DCF 与压力测试，写入类操作只读 |
 | `demos/ubuntu-zeromatrix/` | 按仓库 README、`scripts/build-online.py` 与验收文档编写的流程模拟，不运行真实构建 |
 | `demos/mathpicasso/` | 浏览器版函数绘图，示例《灯塔与海》为原创；不包含授权未确认的 Osage 示例 |

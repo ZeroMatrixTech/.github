@@ -282,8 +282,7 @@
       "status": { "tone": "research", "zh": "G0 · 协议规格化", "en": "G0 · Specification" },
       "tags": { "zh": ["协议规格", "Rust", "RIR", "验证模型"], "en": ["Protocol spec", "Rust", "RIR", "Verification model"] },
       "license": { "zh": "Apache-2.0", "en": "Apache-2.0" },
-      "repo": null,
-      "repo_note": { "zh": "仓库暂未公开", "en": "Repository not yet public" },
+      "repo": "https://github.com/ZeroMatrixTech/ACLt",
       "image": "assets/aclt-theater.png",
       "image_alt": { "zh": "ACLt 像素动画开场画面", "en": "Opening frame of the ACLt pixel animation" },
       "demo": {
