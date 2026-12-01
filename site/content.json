@@ -282,8 +282,7 @@
       "status": { "tone": "research", "zh": "G0 · 协议规格化", "en": "G0 · Specification" },
       "tags": { "zh": ["协议规格", "Rust", "RIR", "验证模型"], "en": ["Protocol spec", "Rust", "RIR", "Verification model"] },
       "license": { "zh": "Apache-2.0", "en": "Apache-2.0" },
-      "repo": null,
-      "repo_note": { "zh": "仓库暂未公开", "en": "Repository not yet public" },
+      "repo": "https://github.com/ZeroMatrixTech/ACLt",
       "image": "assets/aclt-theater.png",
       "image_alt": { "zh": "ACLt 像素动画开场画面", "en": "Opening frame of the ACLt pixel animation" },
       "demo": {
@@ -292,6 +291,30 @@
         "desc": { "zh": "跟着 Claude 跑一圈像素世界，看一个计算任务怎样从约定走到结算。约 2 分 30 秒，有配乐。", "en": "Follow Claude through a pixel world as a compute task goes from commitment to settlement. About 2½ minutes, with music." }
       },
       "links": []
+    },
+    {
+      "id": "aclt-whitepaper",
+      "name": "ACLt Element Memoization",
+      "category": "protocol",
+      "summary": {
+        "zh": "ACLt 求解网络的理论基础：一道题拆成要素状态，按伪 DAG 先定交付位置、能共享的只算一次，再用全网步数决定拆法是否值得。基础篇 1.0.1，中英文。",
+        "en": "The theory beneath ACLt's solving network: split a problem into element states, fix delivery locations along a pseudo-DAG, compute shared parts once, and keep a split only if network-wide steps say it pays. Foundations 1.0.1, in Chinese and English."
+      },
+      "status": { "tone": "research", "zh": "基础篇 1.0.1 · 已封版", "en": "Foundations 1.0.1 · Sealed" },
+      "tags": { "zh": ["白皮书", "记忆化", "伪 DAG", "全网核算"], "en": ["White paper", "Memoization", "Pseudo-DAG", "Network accounting"] },
+      "license": { "zh": "版权所有 · 可免费原样转发", "en": "All rights reserved · Free verbatim copies" },
+      "repo": "https://github.com/ZeroMatrixTech/ACLt/tree/main/study/element-memoization",
+      "image": "assets/whitepaper-theater.png",
+      "image_alt": { "zh": "白皮书小剧场中的伪 DAG 画面", "en": "The pseudo-DAG scene of the white paper theater" },
+      "demo": {
+        "href": "demos/whitepaper-theater.html",
+        "label": { "zh": "白皮书小剧场", "en": "White paper theater" },
+        "desc": { "zh": "跟着 Claude 从逻辑节点走到伪 DAG 和全网的账，看一道题怎样只算一次。约 3 分 44 秒，有配乐。", "en": "Follow Claude from logical nodes to the pseudo-DAG and the network-wide ledger, and watch one problem get solved only once. About 3¾ minutes, with music." }
+      },
+      "links": [
+        { "href": "https://github.com/ZeroMatrixTech/ACLt/blob/main/study/element-memoization/whitepaper/ACLT-ELEMENT-MEMOIZATION-WHITEPAPER-v1.0.1-20261128.pdf", "zh": "中文 PDF", "en": "Chinese PDF" },
+        { "href": "https://github.com/ZeroMatrixTech/ACLt/blob/main/study/element-memoization/whitepaper/ACLT-ELEMENT-MEMOIZATION-WHITEPAPER-v1.0.1-EN-20261128.pdf", "zh": "英文 PDF", "en": "English PDF" }
+      ]
     },
     {
       "id": "reachterminal",
